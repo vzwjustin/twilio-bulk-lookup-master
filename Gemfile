@@ -6,14 +6,14 @@ ruby '3.3.6' # Latest stable Ruby version
 # Core Rails gems - using Rails 7.2 for better gem compatibility
 gem 'bootsnap', '>= 1.18.0', require: false
 gem 'pg', '~> 1.5'
-gem 'puma', '~> 6.4'
+gem 'puma', '~> 7.2'
 gem 'rails', '~> 7.2.0'
 gem 'sprockets-rails' # For asset pipeline
 
 # Authentication and Admin interface
 gem 'activeadmin', '~> 3.2'
 gem 'active_admin_import', '~> 5.0'
-gem 'devise', '~> 4.9'
+gem 'devise', '~> 5.0'
 gem 'inherited_resources', '~> 1.14'
 gem 'kaminari', '~> 1.2' # Required by ActiveAdmin
 gem 'ransack', '~> 4.2' # Required by ActiveAdmin
@@ -36,9 +36,9 @@ gem 'turbo-rails', '~> 2.0' # Modern replacement for Turbolinks
 gem 'redis', '~> 5.3'
 
 # HTTP clients for API integrations
-gem 'faraday', '~> 2.7'
+gem 'faraday', '~> 2.14'
 gem 'faraday-retry', '~> 2.2'
-gem 'httparty', '~> 0.21'
+gem 'httparty', '~> 0.24'
 
 # Parallel processing for API enrichment
 gem 'concurrent-ruby', '~> 1.2'
